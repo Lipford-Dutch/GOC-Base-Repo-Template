@@ -30,6 +30,11 @@ Every child repository should keep:
 - Known limitations must be explicit.
 - Architecture decisions belong in ADRs.
 
+## Workspace Organization
+
+Use the [workspace layout and naming standard](workspace-layout.md) for project
+identity, checkouts, documents, chats, recurring tasks, and safe consolidation.
+
 ## Template Hygiene
 
 Do not add product-specific implementation details to this template. Put examples
