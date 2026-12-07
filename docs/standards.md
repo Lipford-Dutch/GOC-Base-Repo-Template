@@ -1,4 +1,4 @@
-# Repository Standards
+# Repository Standards  
 
 ## Required Files
 
