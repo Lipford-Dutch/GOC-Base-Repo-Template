@@ -42,6 +42,7 @@ nav:
       - Ownership: ownership.md
   - Standards:
       - Repository Standards: standards.md
+      - Workspace Layout and Naming: workspace-layout.md
       - Documentation Standards: docs-standards.md
       - Security Baseline: security-baseline.md
       - CI/CD Baseline: ci-cd-baseline.md

@@ -1,4 +1,4 @@
-# Repository Standards
+# Repository Standards  
 
 ## Required Files
 
@@ -29,6 +29,11 @@ Every child repository should keep:
 - Operational procedures must include validation and rollback steps.
 - Known limitations must be explicit.
 - Architecture decisions belong in ADRs.
+
+## Workspace Organization
+
+Use the [workspace layout and naming standard](workspace-layout.md) for project
+identity, checkouts, documents, chats, recurring tasks, and safe consolidation.
 
 ## Template Hygiene
 
