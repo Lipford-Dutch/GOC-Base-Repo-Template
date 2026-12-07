@@ -1,4 +1,4 @@
-# Workspace layout and naming   
+# Workspace layout and naming     
 
 This standard gives each project one identity and a clear source of truth.
 Apply it to new work; migrate existing work in reviewed, reversible batches. An
